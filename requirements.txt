@@ -1,0 +1,22 @@
+# streamlit==1.37.1
+# google-generativeai==0.7.2
+# python-dotenv==1.0.1
+# Core
+streamlit==1.36.0
+python-dotenv==1.0.1
+
+# Google Gemini
+google-generativeai==0.8.3
+
+# File handling
+pdfplumber==0.11.4
+python-pptx==1.0.2
+pytesseract==0.3.13
+Pillow==10.4.0
+
+# Audio/Video
+pydub==0.25.1
+moviepy==1.0.3
+
+# Utilities
+protobuf==5.28.2 
